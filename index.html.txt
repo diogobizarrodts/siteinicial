@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Serviços</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login" class="container">
+  <img src="assets/logo.png" alt="Logo" class="logo">
+  <h2>Bem-vindo ao Sistema de Serviços</h2>
+  <input type="email" id="user" placeholder="Email">
+  <input type="password" id="pass" placeholder="Senha">
+  <button onclick="login()">Entrar</button>
+</div>
+
+<!-- DASHBOARD -->
+<div id="app" class="container" style="display:none;">
+  <header>
+    <h1>📋 Meus Serviços</h1>
+    <button class="btn-logout" onclick="logout()">Sair</button>
+  </header>
+
+  <section class="form">
+    <h2>Adicionar Serviço</h2>
+    <input id="titulo" placeholder="Nome do serviço">
+    <input id="cliente" placeholder="Cliente">
+    <input type="date" id="prazo">
+    <select id="status">
+      <option>Pendente</option>
+      <option>Em andamento</option>
+      <option>Concluído</option>
+    </select>
+    <button onclick="adicionarServico()">Adicionar</button>
+  </section>
+
+  <section class="lista">
+    <h2>Serviços Cadastrados</h2>
+    <div id="lista" class="cards"></div>
+  </section>
+</div>
+
+<!-- Firebase SDK -->
+<script type="module" src="script.js"></script>
+</body>
+</html>
